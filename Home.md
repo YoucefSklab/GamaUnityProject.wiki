@@ -1,4 +1,4 @@
-##Welcome to the GamaUnityProject wiki!
+# To do list (Perspectives)
 
-To do list: 
+* A generic method to create GAMA agents on Unity scene (with their attributes). 
 
