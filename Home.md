@@ -6,4 +6,5 @@
 * Integrate FileHelpers: [https://www.filehelpers.net/](https://www.filehelpers.net/)
 * Fix the build errors
 * Create a dll library
+* Use existant network plug-in
 
